@@ -38,6 +38,7 @@ The full threat model — what a misbehaving agent could try and which control s
 
 - SUMIT API: <https://app.sumit.co.il/developers/api/>
 - Companion runtime libs: [`sumit-api`](https://github.com/Digitizers/sumit-api), [`sumit-react`](https://github.com/Digitizers/sumit-react)
+- From vibe coding to real billing, and done-for-you setup: [Digitizer](https://www.digitizer.studio/vibe-coding-ecommerce-sumit/)
 
 ---
 
